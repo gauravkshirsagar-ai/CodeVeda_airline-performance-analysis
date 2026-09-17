@@ -1,0 +1,181 @@
+airline,year,month,complaints_count,top_complaint_category
+Indigo,2023,1,201,Rescheduling
+Air India,2023,1,191,Rescheduling
+Akasa Air,2023,1,92,Flight Delay
+Spicejet,2023,1,126,Flight Delay
+Indigo,2023,2,60,Flight Delay
+Air India,2023,2,129,Rescheduling
+Akasa Air,2023,2,40,Cancellation / Refund
+Spicejet,2023,2,58,Flight Delay
+Indigo,2023,3,43,Flight Delay
+Air India,2023,3,119,Baggage Handling
+Akasa Air,2023,3,12,Flight Delay
+Spicejet,2023,3,46,Flight Delay
+Indigo,2023,4,95,Rescheduling
+Air India,2023,4,155,Flight Delay
+Akasa Air,2023,4,40,Baggage Handling
+Spicejet,2023,4,64,Customer Service
+Indigo,2023,5,117,Flight Delay
+Air India,2023,5,74,Customer Service
+Akasa Air,2023,5,22,Customer Service
+Spicejet,2023,5,59,Baggage Handling
+Indigo,2023,6,149,Baggage Handling
+Air India,2023,6,268,Baggage Handling
+Akasa Air,2023,6,64,Flight Delay
+Spicejet,2023,6,81,Customer Service
+Indigo,2023,7,128,Cancellation / Refund
+Air India,2023,7,91,Customer Service
+Akasa Air,2023,7,31,Customer Service
+Spicejet,2023,7,93,Cancellation / Refund
+Indigo,2023,8,190,Baggage Handling
+Air India,2023,8,256,Rescheduling
+Akasa Air,2023,8,34,Flight Delay
+Spicejet,2023,8,150,Rescheduling
+Indigo,2023,9,101,Rescheduling
+Air India,2023,9,196,Customer Service
+Akasa Air,2023,9,36,Rescheduling
+Spicejet,2023,9,117,Flight Delay
+Indigo,2023,10,75,Cancellation / Refund
+Air India,2023,10,92,Customer Service
+Akasa Air,2023,10,9,Cancellation / Refund
+Spicejet,2023,10,81,Customer Service
+Indigo,2023,11,65,Rescheduling
+Air India,2023,11,123,Flight Delay
+Akasa Air,2023,11,40,Baggage Handling
+Spicejet,2023,11,40,Flight Delay
+Indigo,2023,12,155,Customer Service
+Air India,2023,12,268,Rescheduling
+Akasa Air,2023,12,30,Cancellation / Refund
+Spicejet,2023,12,93,Cancellation / Refund
+Indigo,2024,1,180,Cancellation / Refund
+Air India,2024,1,119,Baggage Handling
+Akasa Air,2024,1,35,Baggage Handling
+Spicejet,2024,1,108,Rescheduling
+Indigo,2024,2,72,Cancellation / Refund
+Air India,2024,2,86,Customer Service
+Akasa Air,2024,2,24,Flight Delay
+Spicejet,2024,2,43,Customer Service
+Indigo,2024,3,89,Rescheduling
+Air India,2024,3,146,Flight Delay
+Akasa Air,2024,3,25,Rescheduling
+Spicejet,2024,3,39,Rescheduling
+Indigo,2024,4,70,Flight Delay
+Air India,2024,4,138,Customer Service
+Akasa Air,2024,4,7,Rescheduling
+Spicejet,2024,4,37,Flight Delay
+Indigo,2024,5,100,Customer Service
+Air India,2024,5,166,Cancellation / Refund
+Akasa Air,2024,5,28,Customer Service
+Spicejet,2024,5,27,Baggage Handling
+Indigo,2024,6,157,Rescheduling
+Air India,2024,6,234,Cancellation / Refund
+Akasa Air,2024,6,23,Baggage Handling
+Spicejet,2024,6,49,Baggage Handling
+Indigo,2024,7,159,Customer Service
+Air India,2024,7,278,Customer Service
+Akasa Air,2024,7,37,Rescheduling
+Spicejet,2024,7,52,Baggage Handling
+Indigo,2024,8,52,Flight Delay
+Air India,2024,8,175,Flight Delay
+Akasa Air,2024,8,38,Customer Service
+Spicejet,2024,8,68,Cancellation / Refund
+Indigo,2024,9,139,Baggage Handling
+Air India,2024,9,224,Cancellation / Refund
+Akasa Air,2024,9,44,Flight Delay
+Spicejet,2024,9,62,Cancellation / Refund
+Indigo,2024,10,75,Customer Service
+Air India,2024,10,105,Cancellation / Refund
+Akasa Air,2024,10,23,Customer Service
+Spicejet,2024,10,33,Customer Service
+Indigo,2024,11,42,Flight Delay
+Air India,2024,11,154,Cancellation / Refund
+Akasa Air,2024,11,35,Flight Delay
+Spicejet,2024,11,82,Rescheduling
+Indigo,2024,12,184,Customer Service
+Air India,2024,12,124,Cancellation / Refund
+Akasa Air,2024,12,52,Customer Service
+Spicejet,2024,12,74,Rescheduling
+Indigo,2025,1,79,Baggage Handling
+Air India,2025,1,167,Flight Delay
+Akasa Air,2025,1,35,Baggage Handling
+Spicejet,2025,1,87,Customer Service
+Indigo,2025,2,100,Cancellation / Refund
+Air India,2025,2,157,Flight Delay
+Akasa Air,2025,2,30,Customer Service
+Spicejet,2025,2,63,Customer Service
+Indigo,2025,3,55,Rescheduling
+Air India,2025,3,221,Baggage Handling
+Akasa Air,2025,3,20,Rescheduling
+Spicejet,2025,3,94,Flight Delay
+Indigo,2025,4,72,Rescheduling
+Air India,2025,4,73,Cancellation / Refund
+Akasa Air,2025,4,14,Cancellation / Refund
+Spicejet,2025,4,103,Customer Service
+Indigo,2025,5,93,Baggage Handling
+Air India,2025,5,70,Rescheduling
+Akasa Air,2025,5,39,Rescheduling
+Spicejet,2025,5,44,Flight Delay
+Indigo,2025,6,121,Customer Service
+Air India,2025,6,68,Customer Service
+Akasa Air,2025,6,38,Flight Delay
+Spicejet,2025,6,78,Flight Delay
+Indigo,2025,7,235,Customer Service
+Air India,2025,7,123,Baggage Handling
+Akasa Air,2025,7,19,Cancellation / Refund
+Spicejet,2025,7,85,Baggage Handling
+Indigo,2025,8,134,Rescheduling
+Air India,2025,8,137,Flight Delay
+Akasa Air,2025,8,43,Cancellation / Refund
+Spicejet,2025,8,54,Rescheduling
+Indigo,2025,9,109,Cancellation / Refund
+Air India,2025,9,106,Flight Delay
+Akasa Air,2025,9,40,Rescheduling
+Spicejet,2025,9,80,Cancellation / Refund
+Indigo,2025,10,71,Flight Delay
+Air India,2025,10,109,Flight Delay
+Akasa Air,2025,10,14,Baggage Handling
+Spicejet,2025,10,33,Baggage Handling
+Indigo,2025,11,67,Flight Delay
+Air India,2025,11,103,Customer Service
+Akasa Air,2025,11,24,Rescheduling
+Spicejet,2025,11,59,Cancellation / Refund
+Indigo,2025,12,151,Customer Service
+Air India,2025,12,294,Customer Service
+Akasa Air,2025,12,77,Customer Service
+Spicejet,2025,12,99,Rescheduling
+Indigo,2026,1,127,Flight Delay
+Air India,2026,1,179,Baggage Handling
+Akasa Air,2026,1,28,Rescheduling
+Spicejet,2026,1,134,Cancellation / Refund
+Indigo,2026,2,39,Cancellation / Refund
+Air India,2026,2,90,Cancellation / Refund
+Akasa Air,2026,2,20,Rescheduling
+Spicejet,2026,2,81,Customer Service
+Indigo,2026,3,54,Customer Service
+Air India,2026,3,122,Flight Delay
+Akasa Air,2026,3,14,Baggage Handling
+Spicejet,2026,3,47,Flight Delay
+Indigo,2026,4,82,Flight Delay
+Air India,2026,4,106,Customer Service
+Akasa Air,2026,4,9,Customer Service
+Spicejet,2026,4,63,Flight Delay
+Indigo,2026,5,50,Rescheduling
+Air India,2026,5,73,Flight Delay
+Akasa Air,2026,5,35,Cancellation / Refund
+Spicejet,2026,5,52,Customer Service
+Indigo,2026,6,75,Flight Delay
+Air India,2026,6,211,Cancellation / Refund
+Akasa Air,2026,6,42,Cancellation / Refund
+Spicejet,2026,6,94,Customer Service
+Indigo,2026,7,123,Cancellation / Refund
+Air India,2026,7,178,Cancellation / Refund
+Akasa Air,2026,7,58,Customer Service
+Spicejet,2026,7,80,Baggage Handling
+Indigo,2026,8,77,Baggage Handling
+Air India,2026,8,177,Baggage Handling
+Akasa Air,2026,8,24,Cancellation / Refund
+Spicejet,2026,8,50,Baggage Handling
+Indigo,2026,9,160,Rescheduling
+Air India,2026,9,126,Baggage Handling
+Akasa Air,2026,9,30,Rescheduling
+Spicejet,2026,9,95,Flight Delay
